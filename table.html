@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"> 
+        <title>HTML5 Table example</title>
+        <!--<style>
+        table, th, td { 
+            border: 3px solid rgb(17, 3, 1); 
+            border-collapse: collapse; 
+        } 
+        th,td { 
+            padding: 15px; 
+        }
+        </style>-->
+    </head>
+  <!--<body topmargin="0" leftmargin="0" marginwidth="0" marginheight="0">-->
+  <body>
+<table>
+        <tr>
+            <td>Column1 in Row1</td>
+            <td>Column2 in Row1</td>
+        </tr>
+        <tr>
+            <td>Column1 in Row2</td>
+            <td>Column2 in Row2</td>
+        </tr>
+    </table>
+<br><br>
+<table border="1">
+    <tr>
+        <td>Column1 in Row1</td>
+        <td>Column2 in Row1</td>
+    </tr>
+    <tr>
+        <td>Column1 in Row2</td>
+        <td>Column2 in Row2</td>
+    </tr>
+</table>
+<br><br>
+<table border="1" style="width:100%">
+    <tr>
+        <th>Column1 Heading</th>
+        <th>Column2 Heading</th>
+    </tr>
+    <tr>
+        <td>Column1 in Row1</td>
+        <td>Column2 in Row1</td>
+    </tr>
+    <tr>
+        <td>Column1 in Row2</td>
+        <td>Column2 in Row2</td>
+    </tr>
+</table>
+<br><br>
+<table border="1" bordercolor="green" background="questmono.png" style="width:60%"> 
+    <caption>Table with Logo</caption>
+    <tr> 
+      <th>Firstname</th> 
+      <th>Lastname</th>  
+      <th>Points</th> 
+    </tr>
+    <tr> 
+      <td>Ali</td> 
+      <td>Hyder</td>  
+      <td>98</td>
+    </tr>
+    <tr>
+      <td>Umar</td> 
+      <td>Farooque</td>  
+      <td>98</td> 
+    </tr>
+</table>
+<br><br>
+<table border="2" bgcolor="" cellpadding="6" cellspacing="6" style="width:100%"> 
+    <tr> 
+      <th>Firstname</th> 
+      <th>Lastname</th>  
+      <th>Points</th> 
+    </tr>
+    <tr> 
+      <td>Ali</td> 
+      <td>Hyder</td>  
+      <td>98</td>
+    </tr>
+    <tr>
+      <td>Umar</td> 
+      <td>Farooque</td>  
+      <td>98</td> 
+    </tr>
+  </table>
+<br><br>
+
+<table border="1" id="t01"> 
+    <tr> 
+      <th>Firstname</th> 
+      <th>Lastname</th>  
+      <th>Points</th> 
+    </tr>
+    <tr> 
+      <td>Eve</td>
+      <td>Jackson</td>  
+      <td>94</td> 
+    </tr> 
+  </table>
+  <br><br>
+
+
+<!--table#t01 tr:nth-child(even) { 
+    background-color: #eee; 
+} 
+table#t01 tr:nth-child(odd) { 
+    background-color: #fff; 
+} 
+table#t01 th { 
+    color: white; 
+    background-color: black; 
+}
+<br><br><br>-->
+
+<table border="2" cellpadding="6" cellspacing="6">
+    <tr>
+        <td>A</td>
+        <td>B</td>
+    </tr>
+    <tr>
+        <td>C</td>
+        <td>
+            <table border="2" cellpadding="6" cellspacing="6">
+                <tr>
+                    <td>
+                        <table border="2" cellpadding="6" cellspacing="6">
+                            <tr>
+                                <td>D</td>
+                                <td>E</td>
+                            </tr>
+                            <tr>
+                                <td>F</td>
+                                <td>G</td>
+                            </tr>
+                        </table>
+                    </td>
+                    <td>H</td>
+                </tr>
+                <tr>
+                    <td>I</td>
+                    <td>J</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+<br><br>
+    <table border="2" style="width:50%">
+        <tr><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+        <tr><td colspan="4">This is 1 td spanned on 4 cells</td></tr>
+        <tr><td colspan="2">This is 1st td spanned on 2 cells</td><td colspan="2">This is 2nd td spanned on 2 cells</td></tr>
+    </table>
+
+<br><br>
+<table border="2" style="width:50%">
+    <tr><td rowspan="2">This is spanned on 2 rows</td><td>2nd cell of 1st row</td></tr>
+    <tr><td>1st cell of 2nd row</td>
+</table>
+
+<br><br>
+<table width="100%" cellspacing="0">
+    <tr valign="top" align="center">
+        <td style="width:20%" bgcolor="silver">
+        <br><br><br>
+        <p><a href="index.html">Home Page</a></p>
+        <p><a href="Contact.html">Contact Us</a></p>
+        <p><a href="about.html">About Us</a></p>
+        <p><a href="mailto:quest.edu.pk">Email</a></p>
+        </td>
+        <td style="width:80%">
+        <p><h1>Software Engineering Department</h1>
+        <div>The main objective of the Software Engineering Department is to offer state of the art education to undergraduates so that they can define, design, develop, debug and deliver high quality, reliable and cost-effective software systems
+            Software engineers often work as part of a team working for computer systems design firms, software publishers, or for computer or electronic product manufacturers. Because of the wide variety of software applications, numerous opportunities can be pursued by software engineers. Today, the software industry makes software products to be used by most, if not all, fields, such as in e-commerce, banking, retailing, education, social networks, the defense and gaming industries, etc. Because of this, software engineers are in high demand both in government agencies and private sectors.
+        </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
